@@ -1,0 +1,6 @@
+{
+  "name": "VisionGuard AI",
+  "description": "Synthetic visual reasoning benchmark for evaluating frontier multimodal AI models on industrial and warehouse safety inspection tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
